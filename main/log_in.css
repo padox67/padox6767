@@ -46,12 +46,6 @@ body {
     box-sizing: border-box;
 }
 .log_in1 h1 {
-    font-size: 40px;
-    font-weight: 600;
-    text-align: center;
-    margin: 0 0 10px 0;
-}
-.log_in1 h1 {
     font-family: Arial;
     font-size: 38px;
     font-weight: 800;
