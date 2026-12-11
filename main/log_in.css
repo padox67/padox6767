@@ -1,0 +1,35 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;}
+.log_in1 {
+    display: flex;justify-content: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+
+    width: 500px;
+    height:300px;
+
+    padding: 20px;
+    background-color: rgb(231, 231, 231);
+    border-radius: 10px;
+    
+}
+#log_in,
+#sign_in {
+    margin-top: -8px;
+    height: 50px;
+    font-size: 18px;
+    border-radius: 12px;
+    border: 1px solid #d6d6d6;
+}
+#email,
+#password {
+    border: 1px solid #ced4da;
+    border-radius: 12px;
+    height: 50px;
+    padding: 10px;
+}
